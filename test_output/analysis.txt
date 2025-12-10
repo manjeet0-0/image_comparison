@@ -1,0 +1,3 @@
+SSIM: 0.508173
+Mean HSV correlation: 0.993369
+ORB good matches: 238
